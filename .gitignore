@@ -1,0 +1,16 @@
+# Colcon build folders
+build/
+install/
+log/
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# # Temporary files
+# *.swp
+# *~
+# *.pyc
+# __pycache__/
